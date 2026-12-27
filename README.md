@@ -23,6 +23,12 @@ It runs in the browser on a computer or a phone. There is nothing to install.
 | N, B | Skip ahead in the day, change the weather |
 | Map button | See every named building. Scroll to zoom, click to go there |
 
+## If it runs slowly
+
+The game tunes itself to your computer. Press **P** (or the **Speed** button) to see the frame rate and pick a level yourself: Fastest, Fast, Balanced or Best looking.
+
+On a laptop with two graphics chips, make sure the browser uses the big one. On Linux Mint, right-click the browser in the menu and pick **Run with NVIDIA GPU**.
+
 ## The map
 
 The map that loads first is approximate. The main streets follow Census lines, and 80 named buildings stand where their published addresses or positions put them, with estimated outlines. The rest is filler.
